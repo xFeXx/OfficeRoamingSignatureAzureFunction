@@ -1,0 +1,11 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "TENANT_ID": "YOUR-TENANT-ID",
+    "GRAPH_CLIENT_ID": "YOUR-APP-ID",
+    "GRAPH_CLIENT_SECRET": "YOUR-SECRET", 
+    "AUTOMATION_WEBHOOK_URL": "https://automation.azure.com/webhooks/...."
+  }
+}
